@@ -1,0 +1,40 @@
+{
+  "name": "basecamp",
+  "owner": {
+    "name": "Austin Mao",
+    "url": "https://github.com/austinmao"
+  },
+  "version": "1.0.0",
+  "description": "Everything you need to start your Claude Code expedition - task management, memory, hooks, skills, and best practices",
+  "repository": "https://github.com/austinmao/basecamp",
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "task-management",
+    "productivity",
+    "workflow",
+    "best-practices"
+  ],
+  "plugins": [
+    {
+      "name": "meridian",
+      "description": "Task management framework with structured briefs, persistent memory, approval workflows, and comprehensive hooks/skills",
+      "version": "1.0.0",
+      "author": "Austin Mao",
+      "category": "productivity",
+      "tags": [
+        "tasks",
+        "memory",
+        "hooks",
+        "skills",
+        "workflow"
+      ],
+      "source": {
+        "source": "github",
+        "repo": "austinmao/meridian"
+      },
+      "homepage": "https://github.com/austinmao/meridian",
+      "strict": true
+    }
+  ]
+}
